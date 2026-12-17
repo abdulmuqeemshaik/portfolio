@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* 100% pure black in dark mode with white text */
+  html.dark body {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  /* Crisp white in light mode with black text */
+  html.light body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #000000;
+}
+.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2b2b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4ff00;
+}
+
+/* Neon Pill Button */
+.btn-neon {
+  background-color: #d4ff00;
+  color: #000000;
+  font-weight: 800;
+  border-radius: 9999px;
+  box-shadow: 0 0 20px rgba(212, 255, 0, 0.35);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-neon:hover {
+  background-color: #bbf43d;
+  box-shadow: 0 0 30px rgba(212, 255, 0, 0.55);
+  transform: translateY(-2px);
+}
+
+/* Outline Button */
+.btn-outline {
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+.dark .btn-outline {
+  border: 1.5px solid #2b2b2b;
+  color: #ffffff;
+  background-color: rgba(13, 13, 13, 0.8);
+}
+.dark .btn-outline:hover {
+  border-color: #d4ff00;
+  color: #d4ff00;
+  background-color: rgba(212, 255, 0, 0.05);
+}
+.light .btn-outline {
+  border: 1.5px solid #e2e8f0;
+  color: #000000;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.light .btn-outline:hover {
+  border-color: #000000;
+  background-color: #f8fafc;
+}
+
+/* Card classes with box-shadow and radius */
+.theme-card {
+  border-radius: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dark .theme-card {
+  background-color: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+.dark .theme-card:hover {
+  border-color: rgba(212, 255, 0, 0.3);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), 0 0 20px rgba(212, 255, 0, 0.1);
+}
+.light .theme-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+.light .theme-card:hover {
+  border-color: #000000;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
