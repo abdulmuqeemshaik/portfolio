@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shaik Abdul Muqeem - Full Stack & QA Portfolio
 
 A modern, high-contrast editorial portfolio website customized for **Shaik Abdul Muqeem**, styled in the exact aesthetic of your reference design with **Pitch Black (`#0a0a0a`)**, **Vibrant Neon Lime/Yellow (`#d4ff00`)**, and **Crisp White (`#ffffff`)** sections.
@@ -46,3 +47,6 @@ All data is conveniently centralized in:
 👉 `src/data/portfolioData.js`
 
 You can edit your email, phone, social links, and project descriptions in that single file at any time.
+=======
+# portfolio
+>>>>>>> 514dacbec6bfcb93f7546aa9250b9dd22ba2f1f1
